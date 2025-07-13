@@ -97,9 +97,8 @@ const signin = async (req, res) => {
       response.createSuccessResponse(
         status.status.OK,
         "User logged in successfully",
-        user,
-        isAdmin,
-        token
+        { user, token }, // Include token in the response
+        isAdmin
       ) //include isAdmin in response
     );
   } catch (error) {

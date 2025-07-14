@@ -83,13 +83,13 @@ const signin = async (req, res) => {
     const token = generateToken(user);
     console.log("token", token);
 
-    res.cookie("accessToken", token, {
-      httpOnly: false,
-      secure: true,
-      sameSite: "None",
-      // domain: "https://generosity-hub-client.vercel.app/",
-      maxAge: 60 * 60 * 1000,
-    });
+    // res.cookie("accessToken", token, {
+    //   httpOnly: false,
+    //   secure: true,
+    //   sameSite: "None",
+    //   // domain: "https://generosity-hub-client.vercel.app/",
+    //   maxAge: 60 * 60 * 1000,
+    // });
     // Check user role
     const isAdmin = user.role === "admin";
     console.log("isAdmin", isAdmin);
